@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数策经纬 - 驱动智能未来，决策始于数据</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="数策经纬Logo"></a>
+            </div>
+            
+            <!-- 桌面端菜单 -->
+            <nav class="desktop-menu">
+                <ul>
+                    <li class="nav-item active"><a href="index.html">首页</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="rpa.html">RPA</a></li>
+                            <li><a href="agent.html">Agent</a></li>
+                            <li><a href="knowledge.html">企业知识库</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="solutions/engineering.html">工程机械</a></li>
+                            <li><a href="solutions/education.html">教育</a></li>
+                            <li><a href="solutions/finance.html">金融财务</a></li>
+                            <li><a href="solutions/healthcare.html">医疗健康</a></li>
+                            <li><a href="solutions/retail.html">贸易零售</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company.html">公司介绍</a></li>
+                            <li><a href="pricing.html">定价策略</a></li>
+                            <li><a href="news.html">公司资讯</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li class="nav-item active"><a href="index.html">首页</a></li>
+                
+                <li class="nav-item mobile-dropdown">
+                        <a href="#" class="mobile-dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="mobile-dropdown-menu">
+                            <li><a href="rpa.html">RPA</a></li>
+                            <li><a href="agent.html">Agent</a></li>
+                            <li><a href="knowledge.html">企业知识库</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item mobile-dropdown">
+                        <a href="#" class="mobile-dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="mobile-dropdown-menu">
+                            <li><a href="solutions/engineering.html">工程机械</a></li>
+                            <li><a href="solutions/education.html">教育</a></li>
+                            <li><a href="solutions/finance.html">金融财务</a></li>
+                            <li><a href="solutions/healthcare.html">医疗健康</a></li>
+                            <li><a href="solutions/retail.html">贸易零售</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item mobile-dropdown">
+                        <a href="#" class="mobile-dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="mobile-dropdown-menu">
+                            <li><a href="company.html">公司介绍</a></li>
+                            <li><a href="pricing.html">定价策略</a></li>
+                            <li><a href="news.html">公司资讯</a></li>
+                        </ul>
+                    </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Banner板块 -->
+    <section class="banner">
+        <div class="banner-content">
+            <h1>驱动智能未来，决策始于数据</h1>
+            <p>数策经纬，您的AI应用战略合作伙伴</p>
+            <a href="#" class="cta-btn" id="freeTrialBtn">免费试用</a>
+        </div>
+        <div class="particles-container" id="particles"></div>
+    </section>
+
+    <!-- 核心技术优势板块 -->
+    <section class="core-abilities">
+        <div class="container">
+            <h2>我们的核心AI能力</h2>
+            <div class="abilities-grid">
+                <div class="ability-item reveal-left">
+                    <div class="ability-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>智能RPA</h3>
+                    <p>无缝集成，自动化复杂工作流程，提升效率高达300%</p>
+                </div>
+                
+                <div class="ability-item reveal-center">
+                    <div class="ability-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Agent</h3>
+                    <p>自主决策与学习，7x24小时智能处理业务，赋能企业智能化升级</p>
+                </div>
+                
+                <div class="ability-item reveal-right">
+                    <div class="ability-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>知识库引擎</h3>
+                    <p>构建企业专属知识大脑，精准问答与知识挖掘，释放数据价值</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行业解决方案板块 -->
+    <section class="solutions">
+        <div class="container">
+            <h2>赋能千行百业</h2>
+            
+            <div class="solution-tabs">
+                <button class="tab-btn active" data-tab="engineering">工程机械</button>
+                <button class="tab-btn" data-tab="education">教育</button>
+                <button class="tab-btn" data-tab="finance">金融财务</button>
+                <button class="tab-btn" data-tab="healthcare">医疗健康</button>
+                <button class="tab-btn" data-tab="retail">贸易零售</button>
+            </div>
+            
+            <div class="solution-content">
+                <div class="tab-panel active" id="engineering-panel">
+                    <div class="solution-text">
+                        <h3>智能设备管理与预测性维护系统</h3>
+                        <p>通过AI技术实现设备运行状态实时监测、故障预测与智能维护调度，降低维护成本40%，提高设备利用率25%。</p>
+                        <a href="solutions/engineering.html" class="learn-more">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="solution-image">
+                        <img src="images/engineering-solution.jpg" alt="工程机械解决方案">
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="education-panel">
+                    <div class="solution-text">
+                        <h3>智能教育解决方案</h3>
+                        <p>个性化学习路径规划、智能评分系统与教学效果分析，为教育机构提供全方位AI赋能，提升教学质量与学生体验。</p>
+                        <a href="solutions/education.html" class="learn-more">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="solution-image">
+                        <img src="images/education-solution.jpg" alt="教育解决方案">
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="finance-panel">
+                    <div class="solution-text">
+                        <h3>智能财务分析与风险控制平台</h3>
+                        <p>利用AI技术实现自动化报表生成、智能审计、欺诈检测，助力企业降本增效，规避风险。</p>
+                        <a href="solutions/finance.html" class="learn-more">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="solution-image">
+                        <img src="images/finance-solution.jpg" alt="金融财务解决方案">
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="healthcare-panel">
+                    <div class="solution-text">
+                        <h3>医疗数据分析与辅助诊断系统</h3>
+                        <p>基于AI的医学影像分析、病历智能管理与临床决策支持，提高医疗诊断准确性与效率。</p>
+                        <a href="solutions/healthcare.html" class="learn-more">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="solution-image">
+                        <img src="images/healthcare-solution.jpg" alt="医疗健康解决方案">
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="retail-panel">
+                    <div class="solution-text">
+                        <h3>智能零售分析与精准营销平台</h3>
+                        <p>消费者行为分析、需求预测与智能推荐系统，助力零售企业提升销售额与客户满意度。</p>
+                        <a href="solutions/retail.html" class="learn-more">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="solution-image">
+                        <img src="images/retail-solution.jpg" alt="贸易零售解决方案">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作伙伴板块 -->
+    <section class="partners">
+        <div class="container">
+            <h2>我们的合作伙伴</h2>
+            <div class="partners-marquee">
+                <div class="marquee-track">
+                    <div class="partner-item"><img src="images/partner1.png" alt="合作伙伴1"></div>
+                    <div class="partner-item"><img src="images/partner2.png" alt="合作伙伴2"></div>
+                    <div class="partner-item"><img src="images/partner3.png" alt="合作伙伴3"></div>
+                    <div class="partner-item"><img src="images/partner4.png" alt="合作伙伴4"></div>
+                    <div class="partner-item"><img src="images/partner5.png" alt="合作伙伴5"></div>
+                    <div class="partner-item"><img src="images/partner6.png" alt="合作伙伴6"></div>
+                    <div class="partner-item"><img src="images/partner7.png" alt="合作伙伴7"></div>
+                    <div class="partner-item"><img src="images/partner8.png" alt="合作伙伴8"></div>
+                    <!-- 重复一次以实现无缝滚动效果 -->
+                    <div class="partner-item"><img src="images/partner1.png" alt="合作伙伴1"></div>
+                    <div class="partner-item"><img src="images/partner2.png" alt="合作伙伴2"></div>
+                    <div class="partner-item"><img src="images/partner3.png" alt="合作伙伴3"></div>
+                    <div class="partner-item"><img src="images/partner4.png" alt="合作伙伴4"></div>
+                    <div class="partner-item"><img src="images/partner5.png" alt="合作伙伴5"></div>
+                    <div class="partner-item"><img src="images/partner6.png" alt="合作伙伴6"></div>
+                    <div class="partner-item"><img src="images/partner7.png" alt="合作伙伴7"></div>
+                    <div class="partner-item"><img src="images/partner8.png" alt="合作伙伴8"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@cschengjingwei.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 湖南省长沙市岳麓区XX路XXX号</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>关注我们</h3>
+                    <div class="qrcode-container">
+                        <div class="qrcode-item">
+                            <img src="images/qrcode-official.jpg" alt="公众号二维码">
+                            <p>关注公众号</p>
+                        </div>
+                        <div class="qrcode-item">
+                            <img src="images/qrcode-video.jpg" alt="视频号二维码">
+                            <p>关注视频号</p>
+                        </div>
+                        <div class="qrcode-item">
+                            <img src="images/qrcode-wechat.jpg" alt="企业微信二维码">
+                            <p>添加企业微信</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <div class="quick-links">
+                        <ul>
+                            <li><a href="agent.html">Agent</a></li>
+                            <li><a href="rpa.html">RPA</a></li>
+                            <li><a href="knowledge.html">知识库</a></li>
+                            <li><a href="solutions/engineering.html">工程机械解决方案</a></li>
+                            <li><a href="solutions/education.html">教育解决方案</a></li>
+                            <li><a href="solutions/finance.html">金融财务解决方案</a></li>
+                            <li><a href="solutions/healthcare.html">医疗健康解决方案</a></li>
+                            <li><a href="solutions/retail.html">贸易零售解决方案</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 长沙数策经纬智能科技有限公司. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 免费试用悬浮按钮 -->
+    <div class="floating-btn">
+        <button id="floatingTrialBtn">
+            <i class="fas fa-comment-dots"></i>
+            <span>免费试用</span>
+        </button>
+    </div>
+
+    <!-- 咨询表单模态框 -->
+    <div class="modal" id="trialModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>免费试用咨询</h3>
+            <form id="trialForm">
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">公司 *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">电话 *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱 *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">咨询内容</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">提交</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

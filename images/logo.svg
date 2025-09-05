@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- 背景图形 -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F51B5" />
+      <stop offset="100%" stop-color="#2196F3" />
+    </linearGradient>
+    <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="rgba(0,0,0,0.2)" />
+    </filter>
+  </defs>
+  
+  <!-- 几何图形元素 -->
+  <g filter="url(#logoShadow)">
+    <!-- 左侧抽象数据流动图形 -->
+    <path d="M20,30 Q35,10 50,30 Q65,50 80,30" fill="none" stroke="url(#logoGradient)" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- 右侧抽象AI/RPA图形 -->
+    <circle cx="130" cy="30" r="15" fill="url(#logoGradient)" />
+    <path d="M130,15 L130,45 M115,30 L145,30" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- 连接线 -->
+    <line x1="90" y1="30" x2="115" y2="30" stroke="#3F51B5" stroke-width="2" stroke-dasharray="4,2" />
+  </g>
+  
+  <!-- 文字部分 -->
+  <text x="140" y="45" font-family="'Inter', sans-serif" font-size="12" font-weight="bold" fill="#333">数策经纬</text>
+</svg>

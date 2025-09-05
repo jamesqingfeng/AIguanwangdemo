@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPA机器人流程自动化 - 数策经纬</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="数策经纬Logo"></a>
+            </div>
+            
+            <!-- 桌面端菜单 -->
+            <nav class="desktop-menu">
+                <ul>
+                    <li class="nav-item"><a href="index.html">首页</a></li>
+                    
+                    <li class="nav-item dropdown active">
+                        <a href="#" class="dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="rpa.html">RPA（机器人流程自动化）</a></li>
+                            <li><a href="agent.html">Agent（智能体）</a></li>
+                            <li><a href="knowledge.html">Knowledge Base（知识库）</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="solutions/engineering.html">工程机械</a></li>
+                            <li><a href="solutions/education.html">教育</a></li>
+                            <li><a href="solutions/finance.html">金融财务</a></li>
+                            <li><a href="solutions/healthcare.html">医疗健康</a></li>
+                            <li><a href="solutions/retail.html">贸易零售</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company.html">公司介绍</a></li>
+                            <li><a href="pricing.html">定价策略</a></li>
+                            <li><a href="news.html">公司资讯</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li class="nav-item"><a href="index.html">首页</a></li>
+                
+                <li class="nav-item mobile-dropdown active">
+                    <a href="#" class="mobile-dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="rpa.html">RPA（机器人流程自动化）</a></li>
+                        <li><a href="agent.html">Agent（智能体）</a></li>
+                        <li><a href="knowledge.html">Knowledge Base（知识库）</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="solutions.html#engineering">工程机械</a></li>
+                        <li><a href="solutions.html#education">教育</a></li>
+                        <li><a href="solutions.html#finance">金融财务</a></li>
+                        <li><a href="solutions.html#healthcare">医疗健康</a></li>
+                        <li><a href="solutions.html#retail">贸易零售</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="company.html">公司介绍</a></li>
+                        <li><a href="pricing.html">定价策略</a></li>
+                        <li><a href="news.html">公司资讯</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 产品头部 -->
+    <section class="product-header" style="padding-top: 120px; padding-bottom: 60px; background: linear-gradient(135deg, #0066FF 0%, #0052CC 100%); color: white;">
+        <div class="container">
+            <div class="product-header-content">
+                <h1>RPA（机器人流程自动化）</h1>
+                <p>让软件机器人替您完成重复性工作，释放人力资源，提高业务效率</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品概述 -->
+    <section class="product-overview" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>产品概述</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="product-overview-content" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div class="overview-text" style="flex: 1; min-width: 300px;">
+                    <p>数策经纬RPA解决方案是一款强大的自动化工具，能够模拟人类在计算机上的操作，执行规则明确、重复性高的业务流程。我们的RPA产品集成了AI能力，能够处理复杂场景，实现端到端的流程自动化。</p>
+                    <ul style="margin-top: 20px; padding-left: 20px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--primary-color); margin-right: 10px;"></i>无需修改现有系统，快速部署</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--primary-color); margin-right: 10px;"></i>7×24小时无间断工作，提高业务连续性</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--primary-color); margin-right: 10px;"></i>零错误率，确保流程一致性</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: var(--primary-color); margin-right: 10px;"></i>可监控、可审计，满足合规要求</li>
+                    </ul>
+                </div>
+                <div class="overview-image" style="flex: 1; min-width: 300px;">
+                    <div style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                        <div style="height: 300px; background: linear-gradient(135deg, #E0F7FF 0%, #BBDEFB 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-robot" style="font-size: 120px; color: var(--primary-color); opacity: 0.8;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能 -->
+    <section class="product-features" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心功能</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="features-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-magic" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">智能流程设计器</h3>
+                    <p style="color: var(--text-light);">拖拽式界面，无需编程知识即可快速构建自动化流程，支持条件判断、循环、异常处理等复杂逻辑。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-database" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">数据采集与处理</h3>
+                    <p style="color: var(--text-light);">自动从各类系统、网页、文档中提取数据，进行清洗、转换和加载，支持结构化和非结构化数据处理。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-chart-line" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">流程监控与分析</h3>
+                    <p style="color: var(--text-light);">实时监控机器人运行状态，记录执行日志，生成性能报告，帮助优化流程效率。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-users-cog" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">机器人管理中心</h3>
+                    <p style="color: var(--text-light);">集中管理所有机器人，分配任务优先级，实现资源优化配置，支持机器人队列和负载均衡。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-lock" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">安全与合规</h3>
+                    <p style="color: var(--text-light);">多重身份认证、访问控制、数据加密、审计追踪，确保自动化流程符合行业规范和企业安全要求。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-brain" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">AI增强能力</h3>
+                    <p style="color: var(--text-light);">集成OCR、NLP、计算机视觉等AI技术，能够处理非结构化数据，识别复杂场景，实现更高级的自动化。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 应用场景 -->
+    <section class="application-scenarios" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>应用场景</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="scenarios-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E3F2FD 0%, #90CAF9 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">财务自动化</h3>
+                        <p style="color: var(--text-light);">自动处理发票验证、记账、付款、报表生成等财务流程，减少人工错误，提高财务处理效率。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E8F5E8 0%, #A5D6A7 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">人力资源管理</h3>
+                        <p style="color: var(--text-light);">自动化员工入职、离职流程，薪酬计算，福利管理，培训记录跟踪等HR日常工作。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #FFF3E0 0%, #FFCC80 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">客户服务</h3>
+                        <p style="color: var(--text-light);">自动处理客户咨询、投诉工单、信息更新、满意度调查等，提高客户响应速度和服务质量。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #F3E5F5 0%, #CE93D8 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">供应链管理</h3>
+                        <p style="color: var(--text-light);">自动化采购订单处理、库存管理、供应商信息更新、物流跟踪等供应链流程。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E0F2F1 0%, #80CBC4 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">数据集成与迁移</h3>
+                        <p style="color: var(--text-light);">在不同系统间自动传输数据，实现系统集成和数据同步，支持大规模数据迁移项目。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #FFEBEE 0%, #EF9A9A 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">报表自动化</h3>
+                        <p style="color: var(--text-light);">自动从多个数据源收集数据，生成各类业务报表，定时发送给相关人员，支持自定义报表格式。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户案例 -->
+    <section class="customer-cases" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>客户案例</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="cases-slider" style="margin-top: 40px;">
+                <div class="case-item" style="background-color: white; border-radius: 12px; padding: 40px; box-shadow: var(--shadow);">
+                    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <div style="font-size: 32px; color: var(--primary-color); opacity: 0.1; font-weight: bold; margin-bottom: 10px;">案例</div>
+                            <h3 style="margin-bottom: 20px; font-size: 24px; font-weight: 600;">某大型银行财务流程自动化</h3>
+                            <p style="color: var(--text-light); margin-bottom: 20px;">通过实施数策经纬RPA解决方案，该银行实现了80%的财务流程自动化，处理效率提升了600%，人工错误率降低至零，每年节省成本超过500万元。</p>
+                            <div style="display: flex; align-items: center; gap: 20px;">
+                                <div style="font-weight: 600;">实施效果:</div>
+                                <div style="display: flex; gap: 10px;">
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">效率提升600%</span>
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">错误率0%</span>
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">成本节省500万+</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <div style="width: 100%; max-width: 400px; background-color: var(--light-gray); border-radius: 12px; padding: 30px;">
+                                <div style="height: 250px; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fas fa-building-columns" style="font-size: 100px; color: var(--primary-color); opacity: 0.6;"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品咨询 -->
+    <section class="product-consultation" style="padding: 80px 0; background: linear-gradient(135deg, #0066FF 0%, #0052CC 100%); color: white;">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 style="margin-bottom: 20px;">获取RPA解决方案专属咨询</h2>
+                <p style="margin-bottom: 30px; opacity: 0.9;">填写表单，我们的自动化专家将为您提供定制化的RPA解决方案咨询服务，帮助您识别业务流程中的自动化机会。</p>
+                <a href="#" class="btn" style="display: inline-block; background-color: white; color: var(--primary-color); padding: 12px 30px; border-radius: 6px; font-weight: 600; transition: var(--transition);">立即咨询</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer" style="background-color: var(--secondary-color); color: white; padding: 60px 0 20px;">
+        <div class="container">
+            <div class="footer-top" style="display: flex; flex-wrap: wrap; gap: 40px; margin-bottom: 40px;">
+                <div style="flex: 1; min-width: 200px;">
+                    <h3 style="margin-bottom: 20px; font-size: 20px; font-weight: 600;">数策经纬</h3>
+                    <p style="margin-bottom: 20px; opacity: 0.8; line-height: 1.6;">驱动智能未来，决策始于数据。我们致力于为企业提供最前沿的AI解决方案，助力企业数字化转型。</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-weixin" style="font-size: 20px;"></i></a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-weibo" style="font-size: 20px;"></i></a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-linkedin" style="font-size: 20px;"></i></a>
+                    </div>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">产品</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="rpa.html" style="color: white; opacity: 0.8; transition: var(--transition);">RPA（机器人流程自动化）</a></li>
+                        <li><a href="agent.html" style="color: white; opacity: 0.8; transition: var(--transition);">Agent（智能体）</a></li>
+                        <li><a href="knowledge.html" style="color: white; opacity: 0.8; transition: var(--transition);">Knowledge Base（知识库）</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">解决方案</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="solutions.html#engineering" style="color: white; opacity: 0.8; transition: var(--transition);">工程机械</a></li>
+                        <li><a href="solutions.html#education" style="color: white; opacity: 0.8; transition: var(--transition);">教育</a></li>
+                        <li><a href="solutions.html#finance" style="color: white; opacity: 0.8; transition: var(--transition);">金融财务</a></li>
+                        <li><a href="solutions.html#healthcare" style="color: white; opacity: 0.8; transition: var(--transition);">医疗健康</a></li>
+                        <li><a href="solutions.html#retail" style="color: white; opacity: 0.8; transition: var(--transition);">贸易零售</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">关于我们</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="company.html" style="color: white; opacity: 0.8; transition: var(--transition);">公司介绍</a></li>
+                        <li><a href="pricing.html" style="color: white; opacity: 0.8; transition: var(--transition);">定价策略</a></li>
+                        <li><a href="news.html" style="color: white; opacity: 0.8; transition: var(--transition);">公司资讯</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" style="border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 20px;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+                    <div style="margin-bottom: 10px;">© 2023 数策经纬科技有限公司. 保留所有权利.</div>
+                    <div style="display: flex; gap: 20px;">
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">隐私政策</a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">使用条款</a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">联系我们</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 右下角悬浮框 -->
+    <div class="floating-contact" style="position: fixed; bottom: 30px; right: 30px; z-index: 999;">
+        <button class="contact-btn" style="width: 60px; height: 60px; background-color: var(--primary-color); border-radius: 50%; border: none; color: white; font-size: 24px; cursor: pointer; box-shadow: var(--shadow-hover); transition: var(--transition);">
+            <i class="fas fa-comments"></i>
+        </button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

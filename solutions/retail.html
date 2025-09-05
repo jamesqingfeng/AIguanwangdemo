@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贸易零售智能解决方案 - 长沙数策经纬智能科技有限公司</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/solutions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html"><img src="../images/logo.png" alt="长沙数策经纬Logo"></a>
+            </div>
+            
+            <!-- 桌面端菜单 -->
+            <nav class="desktop-menu">
+                <ul>
+                    <li class="nav-item"><a href="../index.html">首页</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../rpa.html">RPA（机器人流程自动化）</a></li>
+                            <li><a href="../agent.html">Agent（智能体）</a></li>
+                            <li><a href="../knowledge.html">Knowledge Base（知识库）</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown active">
+                        <a href="#" class="dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="engineering.html">工程机械</a></li>
+                            <li><a href="education.html">教育</a></li>
+                            <li><a href="finance.html">金融财务</a></li>
+                            <li><a href="healthcare.html">医疗健康</a></li>
+                            <li><a href="retail.html">贸易零售</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../company.html">公司介绍</a></li>
+                            <li><a href="../pricing.html">定价策略</a></li>
+                            <li><a href="../news.html">公司资讯</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li class="nav-item"><a href="../index.html">首页</a></li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="../rpa.html">RPA（机器人流程自动化）</a></li>
+                        <li><a href="../agent.html">Agent（智能体）</a></li>
+                        <li><a href="../knowledge.html">Knowledge Base（知识库）</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown active">
+                    <a href="#" class="mobile-dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="engineering.html">工程机械</a></li>
+                        <li><a href="education.html">教育</a></li>
+                        <li><a href="finance.html">金融财务</a></li>
+                        <li><a href="healthcare.html">医疗健康</a></li>
+                        <li><a href="retail.html">贸易零售</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="../company.html">公司介绍</a></li>
+                        <li><a href="../pricing.html">定价策略</a></li>
+                        <li><a href="../news.html">公司资讯</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 解决方案头部 -->
+    <section class="solution-header" style="padding-top: 120px; padding-bottom: 60px; background: linear-gradient(135deg, #9C27B0 0%, #7B1FA2 100%); color: white;">
+        <div class="container">
+            <div class="solution-header-content">
+                <h1>贸易零售智能解决方案</h1>
+                <p>AI+RPA赋能贸易零售数字化转型，提升运营效率与客户体验</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 痛点分析 -->
+    <section class="pain-points" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>行业痛点</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="pain-points-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="pain-point-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                    <div class="pain-point-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-shopping-cart" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">运营成本高</h3>
+                    <p>大量的订单处理、库存管理、客户服务等重复性工作需要大量人力，运营成本高，效率低下。</p>
+                </div>
+                
+                <div class="pain-point-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                    <div class="pain-point-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-user-friends" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">客户体验不佳</h3>
+                    <p>客户咨询回复慢、订单处理不及时、个性化推荐不准确等问题，导致客户满意度低，流失率高。</p>
+                </div>
+                
+                <div class="pain-point-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                    <div class="pain-point-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-chart-line" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">数据利用率低</h3>
+                    <p>销售数据、客户行为数据等分散存储，缺乏有效整合和分析，无法为业务决策提供有力支持。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 解决方案概述 -->
+    <section class="solution-overview" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>解决方案</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="solution-content" style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center; margin-top: 40px;">
+                <div class="solution-text" style="flex: 1; min-width: 300px;">
+                    <h3>智慧零售综合解决方案</h3>
+                    <p>长沙数策经纬智能科技有限公司为贸易零售行业打造的智慧零售解决方案，融合AI与RPA技术，实现订单处理自动化、智能客户服务、精准营销和供应链优化，助力零售企业数字化转型，提升竞争力。</p>
+                    <ul style="margin-top: 20px; padding-left: 20px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>RPA自动化处理订单、库存、物流等业务流程</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>智能客服系统，7*24小时响应用户咨询</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>AI精准营销推荐，提高转化率和客单价</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>销售数据智能分析，辅助业务决策</li>
+                    </ul>
+                </div>
+                <div class="solution-image" style="flex: 1; min-width: 300px;">
+                    <div style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                        <div style="height: 300px; background: linear-gradient(135deg, #D1C4E9 0%, #9575CD 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-store" style="font-size: 120px; color: #4A148C; opacity: 0.8;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能 -->
+    <section class="solution-features" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心功能</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="features-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-file-invoice-dollar" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">订单处理自动化</h3>
+                    <p>RPA自动处理订单录入、订单状态更新、发货通知等流程，提高订单处理效率和准确性。</p>
+                </div>
+                
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-robot" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">智能客服系统</h3>
+                    <p>基于AI的智能客服系统，自动回复客户咨询，处理常见问题，转接复杂问题给人工客服。</p>
+                </div>
+                
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-shopping-bag" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">精准营销推荐</h3>
+                    <p>AI分析客户行为数据和购买历史，智能推荐相关产品和促销活动，提高转化率和客单价。</p>
+                </div>
+                
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-warehouse" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">智能库存管理</h3>
+                    <p>自动监控库存水平，预测库存需求，生成采购建议，避免库存积压和缺货风险。</p>
+                </div>
+                
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-chart-bar" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">销售数据分析</h3>
+                    <p>自动分析销售数据、客户行为数据等，生成多维度报表，为业务决策提供数据支持。</p>
+                </div>
+                
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-truck" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">物流配送优化</h3>
+                    <p>优化物流配送路线和时间，提高配送效率，降低物流成本，提升客户满意度。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户案例 -->
+    <section class="customer-cases" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>客户案例</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="case-study" style="background-color: white; border-radius: 12px; padding: 40px; box-shadow: var(--shadow); margin-top: 40px;">
+                <div class="case-header" style="display: flex; align-items: center; margin-bottom: 30px;">
+                    <div class="case-logo" style="width: 100px; height: 100px; background-color: var(--light-gray); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 30px;">
+                        <i class="fas fa-shopping-basket" style="font-size: 48px; color: var(--primary-color);"></i>
+                    </div>
+                    <div class="case-info">
+                        <h3 style="font-size: 24px; font-weight: 600; margin-bottom: 10px;">某电商平台</h3>
+                        <p style="color: var(--text-light);">订单处理效率提升70%，客户满意度提高40%</p>
+                    </div>
+                </div>
+                <div class="case-content" style="line-height: 1.8;">
+                    <h4 style="font-size: 18px; font-weight: 600; margin-bottom: 15px;">项目背景</h4>
+                    <p>该电商平台日均订单量超过10万单，面临订单处理效率低、客户咨询量大、库存管理困难等问题，导致运营成本高，客户满意度低。</p>
+                    
+                    <h4 style="font-size: 18px; font-weight: 600; margin: 20px 0 15px;">解决方案</h4>
+                    <p>长沙数策经纬智能科技有限公司为其部署了智慧零售综合解决方案，实现了订单处理自动化、智能客服、精准营销推荐和智能库存管理。</p>
+                    
+                    <h4 style="font-size: 18px; font-weight: 600; margin: 20px 0 15px;">实施效果</h4>
+                    <ul style="margin-top: 10px; padding-left: 20px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>订单处理效率提升70%</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>客户咨询响应时间缩短80%</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>客户满意度提高40%</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>库存周转率提高30%</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #9C27B0; margin-right: 10px;"></i>营销转化率提升50%</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务模式 -->
+    <section class="service-model" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>我们的服务模式</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="service-steps" style="display: flex; flex-wrap: wrap; gap: 30px; margin-top: 40px;">
+                <div class="service-step" style="flex: 1; min-width: 250px; background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); text-align: center;">
+                    <div class="step-number" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                        <span style="font-size: 24px; font-weight: 600; color: white;">1</span>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">需求诊断</h3>
+                    <p>深入了解零售企业运营现状、业务流程和痛点需求，制定个性化智慧零售解决方案。</p>
+                </div>
+                
+                <div class="service-step" style="flex: 1; min-width: 250px; background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); text-align: center;">
+                    <div class="step-number" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                        <span style="font-size: 24px; font-weight: 600; color: white;">2</span>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">方案设计</h3>
+                    <p>基于诊断结果，设计AI+RPA融合的智慧零售解决方案，包括系统架构、功能模块和实施路径。</p>
+                </div>
+                
+                <div class="service-step" style="flex: 1; min-width: 250px; background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); text-align: center;">
+                    <div class="step-number" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                        <span style="font-size: 24px; font-weight: 600; color: white;">3</span>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">落地实施</h3>
+                    <p>专业团队负责系统部署、数据对接、流程配置和人员培训，确保解决方案顺利落地。</p>
+                </div>
+                
+                <div class="service-step" style="flex: 1; min-width: 250px; background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); text-align: center;">
+                    <div class="step-number" style="width: 60px; height: 60px; background-color: #9C27B0; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                        <span style="font-size: 24px; font-weight: 600; color: white;">4</span>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">运维优化</h3>
+                    <p>持续监测系统运行效果，收集用户反馈，不断优化系统功能和性能，确保长期价值。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 咨询区 -->
+    <section class="consultation" style="padding: 80px 0; background: linear-gradient(135deg, #9C27B0 0%, #7B1FA2 100%); color: white;">
+        <div class="container">
+            <div class="consultation-content" style="text-align: center;">
+                <h2 style="margin-bottom: 20px;">开启贸易零售数字化转型之旅</h2>
+                <p style="margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto;">我们提供免费的贸易零售数字化诊断服务，为您的零售企业量身定制最适合的智慧零售解决方案，提升运营效率和客户体验。</p>
+                <a href="#" class="cta-btn" id="freeTrialBtn" style="background-color: white; color: #9C27B0; font-weight: 600; padding: 12px 30px; border-radius: 6px; display: inline-block; transition: var(--transition);">立即咨询</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> 400-888-XXXX</li>
+                        <li><i class="fas fa-envelope"></i> contact@datameridian.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 上海市浦东新区张江高科技园区XX路XXX号</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>关注我们</h3>
+                    <div class="qrcode-container">
+                        <div class="qrcode-item">
+                            <img src="../images/qrcode-official.jpg" alt="公众号二维码">
+                            <p>关注公众号</p>
+                        </div>
+                        <div class="qrcode-item">
+                            <img src="../images/qrcode-video.jpg" alt="视频号二维码">
+                            <p>关注视频号</p>
+                        </div>
+                        <div class="qrcode-item">
+                            <img src="../images/qrcode-wechat.jpg" alt="企业微信二维码">
+                            <p>添加企业微信</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <div class="quick-links">
+                        <div class="links-group">
+                            <h4>产品</h4>
+                            <ul>
+                                <li><a href="../rpa.html">RPA（机器人流程自动化）</a></li>
+                                <li><a href="../agent.html">Agent（智能体）</a></li>
+                                <li><a href="../knowledge.html">Knowledge Base（知识库）</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="links-group">
+                            <h4>解决方案</h4>
+                            <ul>
+                                <li><a href="engineering.html">工程机械</a></li>
+                                <li><a href="education.html">教育</a></li>
+                                <li><a href="finance.html">金融财务</a></li>
+                                <li><a href="healthcare.html">医疗健康</a></li>
+                                <li><a href="retail.html">贸易零售</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="links-group">
+                            <h4>关于我们</h4>
+                            <ul>
+                                <li><a href="../company.html">公司介绍</a></li>
+                                <li><a href="../pricing.html">定价策略</a></li>
+                                <li><a href="../news.html">公司资讯</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 长沙数策经纬智能科技有限公司. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 免费试用悬浮按钮 -->
+    <div class="floating-btn">
+        <button id="floatingTrialBtn">
+            <i class="fas fa-comment-dots"></i>
+            <span>免费试用</span>
+        </button>
+    </div>
+
+    <!-- 咨询表单模态框 -->
+    <div class="modal" id="trialModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>免费试用咨询</h3>
+            <form id="trialForm">
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">公司 *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">电话 *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱 *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">咨询内容</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">提交</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

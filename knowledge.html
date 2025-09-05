@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base知识库 - 数策经纬</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="数策经纬Logo"></a>
+            </div>
+            
+            <!-- 桌面端菜单 -->
+            <nav class="desktop-menu">
+                <ul>
+                    <li class="nav-item"><a href="index.html">首页</a></li>
+                    
+                    <li class="nav-item dropdown active">
+                        <a href="#" class="dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="rpa.html">RPA（机器人流程自动化）</a></li>
+                            <li><a href="agent.html">Agent（智能体）</a></li>
+                            <li><a href="knowledge.html">Knowledge Base（知识库）</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="solutions/engineering.html">工程机械</a></li>
+                            <li><a href="solutions/education.html">教育</a></li>
+                            <li><a href="solutions/finance.html">金融财务</a></li>
+                            <li><a href="solutions/healthcare.html">医疗健康</a></li>
+                            <li><a href="solutions/retail.html">贸易零售</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a href="#" class="dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company.html">公司介绍</a></li>
+                            <li><a href="pricing.html">定价策略</a></li>
+                            <li><a href="news.html">公司资讯</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li class="nav-item"><a href="index.html">首页</a></li>
+                
+                <li class="nav-item mobile-dropdown active">
+                    <a href="#" class="mobile-dropdown-toggle">产品 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="rpa.html">RPA（机器人流程自动化）</a></li>
+                        <li><a href="agent.html">Agent（智能体）</a></li>
+                        <li><a href="knowledge.html">Knowledge Base（知识库）</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">解决方案 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="solutions.html#engineering">工程机械</a></li>
+                        <li><a href="solutions.html#education">教育</a></li>
+                        <li><a href="solutions.html#finance">金融财务</a></li>
+                        <li><a href="solutions.html#healthcare">医疗健康</a></li>
+                        <li><a href="solutions.html#retail">贸易零售</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">关于我们 <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="company.html">公司介绍</a></li>
+                        <li><a href="pricing.html">定价策略</a></li>
+                        <li><a href="news.html">公司资讯</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 产品头部 -->
+    <section class="product-header" style="padding-top: 120px; padding-bottom: 60px; background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%); color: white;">
+        <div class="container">
+            <div class="product-header-content">
+                <h1>Knowledge Base（知识库）</h1>
+                <p>集中管理企业知识资产，实现知识共享与传承，提升组织协作效率</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品概述 -->
+    <section class="product-overview" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>产品概述</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="product-overview-content" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div class="overview-text" style="flex: 1; min-width: 300px;">
+                    <p>数策经纬Knowledge Base是一款企业级知识库管理平台，帮助企业集中存储、组织和管理各类知识资产，包括文档、案例、经验、最佳实践等。我们的知识库结合了AI技术，提供智能搜索、知识推荐、自动分类等功能，让知识真正成为企业的核心竞争力。</p>
+                    <ul style="margin-top: 20px; padding-left: 20px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #1B5E20; margin-right: 10px;"></i>统一知识门户，消除信息孤岛</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #1B5E20; margin-right: 10px;"></i>智能搜索引擎，精准定位所需知识</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #1B5E20; margin-right: 10px;"></i>知识图谱技术，揭示知识间关联关系</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #1B5E20; margin-right: 10px;"></i>权限管理，确保知识安全与合规</li>
+                    </ul>
+                </div>
+                <div class="overview-image" style="flex: 1; min-width: 300px;">
+                    <div style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow);">
+                        <div style="height: 300px; background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-book-open" style="font-size: 120px; color: #1B5E20; opacity: 0.8;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能 -->
+    <section class="product-features" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心功能</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="features-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-search" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">智能搜索引擎</h3>
+                    <p style="color: var(--text-light);">基于自然语言处理和语义理解的智能搜索，支持全文检索、模糊匹配、多维度筛选，快速定位所需知识。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-sitemap" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">知识图谱</h3>
+                    <p style="color: var(--text-light);">构建企业知识图谱，可视化展示知识间的关联关系，帮助用户发现隐性知识和知识盲区。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-file-alt" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">富文本编辑器</h3>
+                    <p style="color: var(--text-light);">功能强大的富文本编辑器，支持Markdown、表格、图片、视频等多种内容格式，简化知识创作过程。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-users" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">协作编辑</h3>
+                    <p style="color: var(--text-light);">支持多人同时编辑同一份文档，实时同步修改内容，评论和批注功能促进团队知识交流与完善。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-shield-alt" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">权限管理</h3>
+                    <p style="color: var(--text-light);">细粒度的访问权限控制，支持多级权限设置，确保敏感知识只有授权人员才能访问，保障知识安全。</p>
+                </div>
+                <div class="feature-card" style="background-color: white; border-radius: 12px; padding: 30px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div class="feature-icon" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fas fa-chart-pie" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">知识 analytics</h3>
+                    <p style="color: var(--text-light);">内置知识使用数据分析功能，跟踪知识访问量、贡献度、更新频率等指标，优化知识管理策略。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 应用场景 -->
+    <section class="application-scenarios" style="padding: 80px 0; background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>应用场景</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="scenarios-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E8F5E9 0%, #A5D6A7 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">企业知识库</h3>
+                        <p style="color: var(--text-light);">集中存储企业规章制度、流程文档、标准操作程序等，确保全员获取统一、最新的企业知识。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E0F7FA 0%, #80DEEA 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">客户支持知识库</h3>
+                        <p style="color: var(--text-light);">建立产品手册、常见问题解答、故障排除指南等，提升客服效率和客户自助服务能力。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #E8EAF6 0%, #9FA8DA 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">研发知识库</h3>
+                        <p style="color: var(--text-light);">管理技术文档、专利信息、研究报告、项目经验等，促进研发团队知识共享和创新。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #FFF3E0 0%, #FFCC80 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">培训知识库</h3>
+                        <p style="color: var(--text-light);">集中管理培训教材、课程视频、学习资料等，支持员工自主学习和培训效果评估。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #F3E5F5 0%, #CE93D8 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">销售知识库</h3>
+                        <p style="color: var(--text-light);">存储产品资料、销售话术、成功案例、竞争分析等，帮助销售团队提高销售效率和转化率。</p>
+                    </div>
+                </div>
+                <div class="scenario-card" style="background-color: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);">
+                    <div style="height: 180px; background: linear-gradient(135deg, #FFEBEE 0%, #EF9A9A 100%);"></div>
+                    <div style="padding: 25px;">
+                        <h3 style="margin-bottom: 15px; font-size: 18px; font-weight: 600;">合规知识库</h3>
+                        <p style="color: var(--text-light);">管理法规文件、合规要求、审计报告等，确保企业运营符合行业规范和法律法规要求。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户案例 -->
+    <section class="customer-cases" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>客户案例</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="cases-slider" style="margin-top: 40px;">
+                <div class="case-item" style="background-color: white; border-radius: 12px; padding: 40px; box-shadow: var(--shadow);">
+                    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <div style="font-size: 32px; color: #1B5E20; opacity: 0.1; font-weight: bold; margin-bottom: 10px;">案例</div>
+                            <h3 style="margin-bottom: 20px; font-size: 24px; font-weight: 600;">某大型制造业企业知识库建设</h3>
+                            <p style="color: var(--text-light); margin-bottom: 20px;">通过建设数策经纬Knowledge Base，该企业将分散在各处的技术文档、操作手册、经验案例等集中管理，知识查找效率提升了90%，新员工培训时间缩短了60%，年培训成本节省超过300万元。</p>
+                            <div style="display: flex; align-items: center; gap: 20px;">
+                                <div style="font-weight: 600;">实施效果:</div>
+                                <div style="display: flex; gap: 10px;">
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">查找效率提升90%</span>
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">培训时间缩短60%</span>
+                                    <span style="background-color: var(--light-gray); padding: 5px 10px; border-radius: 4px; font-size: 14px;">成本节省300万+</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
+                            <div style="width: 100%; max-width: 400px; background-color: var(--light-gray); border-radius: 12px; padding: 30px;">
+                                <div style="height: 250px; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fas fa-industry" style="font-size: 100px; color: #1B5E20; opacity: 0.6;"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品咨询 -->
+    <section class="product-consultation" style="padding: 80px 0; background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%); color: white;">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 style="margin-bottom: 20px;">获取知识库解决方案专属咨询</h2>
+                <p style="margin-bottom: 30px; opacity: 0.9;">填写表单，我们的知识管理专家将为您提供定制化的知识库建设方案，帮助您实现企业知识资产的有效管理和利用。</p>
+                <a href="#" class="btn" style="display: inline-block; background-color: white; color: #1B5E20; padding: 12px 30px; border-radius: 6px; font-weight: 600; transition: var(--transition);">立即咨询</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer" style="background-color: var(--secondary-color); color: white; padding: 60px 0 20px;">
+        <div class="container">
+            <div class="footer-top" style="display: flex; flex-wrap: wrap; gap: 40px; margin-bottom: 40px;">
+                <div style="flex: 1; min-width: 200px;">
+                    <h3 style="margin-bottom: 20px; font-size: 20px; font-weight: 600;">数策经纬</h3>
+                    <p style="margin-bottom: 20px; opacity: 0.8; line-height: 1.6;">驱动智能未来，决策始于数据。我们致力于为企业提供最前沿的AI解决方案，助力企业数字化转型。</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-weixin" style="font-size: 20px;"></i></a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-weibo" style="font-size: 20px;"></i></a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition);"><i class="fab fa-linkedin" style="font-size: 20px;"></i></a>
+                    </div>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">产品</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="rpa.html" style="color: white; opacity: 0.8; transition: var(--transition);">RPA（机器人流程自动化）</a></li>
+                        <li><a href="agent.html" style="color: white; opacity: 0.8; transition: var(--transition);">Agent（智能体）</a></li>
+                        <li><a href="knowledge.html" style="color: white; opacity: 0.8; transition: var(--transition);">Knowledge Base（知识库）</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">解决方案</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="solutions.html#engineering" style="color: white; opacity: 0.8; transition: var(--transition);">工程机械</a></li>
+                        <li><a href="solutions.html#education" style="color: white; opacity: 0.8; transition: var(--transition);">教育</a></li>
+                        <li><a href="solutions.html#finance" style="color: white; opacity: 0.8; transition: var(--transition);">金融财务</a></li>
+                        <li><a href="solutions.html#healthcare" style="color: white; opacity: 0.8; transition: var(--transition);">医疗健康</a></li>
+                        <li><a href="solutions.html#retail" style="color: white; opacity: 0.8; transition: var(--transition);">贸易零售</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="margin-bottom: 20px; font-size: 16px; font-weight: 600;">关于我们</h4>
+                    <ul style="line-height: 2;">
+                        <li><a href="company.html" style="color: white; opacity: 0.8; transition: var(--transition);">公司介绍</a></li>
+                        <li><a href="pricing.html" style="color: white; opacity: 0.8; transition: var(--transition);">定价策略</a></li>
+                        <li><a href="news.html" style="color: white; opacity: 0.8; transition: var(--transition);">公司资讯</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" style="border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 20px;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+                    <div style="margin-bottom: 10px;">© 2023 数策经纬科技有限公司. 保留所有权利.</div>
+                    <div style="display: flex; gap: 20px;">
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">隐私政策</a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">使用条款</a>
+                        <a href="#" style="color: white; opacity: 0.8; transition: var(--transition); font-size: 14px;">联系我们</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 右下角悬浮框 -->
+    <div class="floating-contact" style="position: fixed; bottom: 30px; right: 30px; z-index: 999;">
+        <button class="contact-btn" style="width: 60px; height: 60px; background-color: #1B5E20; border-radius: 50%; border: none; color: white; font-size: 24px; cursor: pointer; box-shadow: var(--shadow-hover); transition: var(--transition);">
+            <i class="fas fa-comments"></i>
+        </button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
